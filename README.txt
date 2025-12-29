@@ -1,7 +1,4 @@
-Template Name: Append
-Template Author: Untree.co
-Template License: https://creativecommons.org/licenses/by/3.0/
-Author URI: https://www.youtube.com/@MPMIPraiseChapel
+Name: MPMIPRAISECHAPEL.org
+Author: Joshua Azu Ashaley
+Church URI: https://www.youtube.com/@MPMIPraiseChapel
 
-Twitter: https://twitter.com/Untree_co
-Facebook: https://web.facebook.com/Untree.co/
