@@ -55,7 +55,7 @@ h2,
 h3,
 h4,
 h5 {
-  color: #000839;
+  color: #91c4bdff;
 }
 
 .text-primary {
@@ -103,20 +103,20 @@ h4,
   box-shadow: none;
 }
 .btn.btn-primary {
-  background: #e84545;
-  border-color: #e84545;
+  background: #91c4bdff;
+  border-color: #91c4bdff;
 }
 .btn.btn-primary:hover {
-  border-color: #ea5757;
-  background: #ea5757;
+  border-color: #16655aff;
+  background: #16655aff;
 }
 .btn.btn-secondary {
-  background: #8e582991;
-  border-color: #362929ff;
+  background: #91c4bdff;
+  border-color: #16655aff;
 }
 .btn.btn-secondary:hover {
-  background: #e84545;
-  border-color: #362929ff;
+  background: #91c4bdff;
+  border-color: #16655aff;
 }
 .btn.btn-white {
   background-color: #ffffff;
@@ -268,7 +268,7 @@ h4,
   padding: 6px 20px;
   border: 1px solid transparent;
   color: #ffffff;
-  background: #e84545;
+  background: #16655aff;
   border-radius: 4px;
 }
 .site-nav .site-navigation .site-menu > li.cta-button a:hover {
@@ -1758,7 +1758,7 @@ h4,
   width: 40px;
   height: 40px;
   position: relative;
-  background: #e84545;
+  background: #91c4bdff;
   border-radius: 4px;
   position: relative;
   top: 0;
@@ -1780,7 +1780,7 @@ h4,
   top: -2px;
 }
 .slider-team-wrap .slider-nav a:hover span {
-  color: #e84545;
+  color: #16655aff;
 }
 
 .more {
@@ -2187,7 +2187,7 @@ h4,
 }
 .unit-4 .unit-4-icon span {
   font-size: 3rem;
-  color: #e84545;
+  color: #91c4bdff;
 }
 .unit-4 .unit-4-icon:before {
   position: absolute;
